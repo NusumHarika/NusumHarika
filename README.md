@@ -71,7 +71,7 @@ A role-based academic management platform designed to streamline student, facult
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/nusum-harika" target="_blank">
+  <a href="https://www.linkedin.com/in/nusum-harika/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
