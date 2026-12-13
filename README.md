@@ -67,20 +67,12 @@ A role-based academic management platform designed to streamline student, facult
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NusumHarika&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NusumHarika&layout=compact&theme=tokyonight" height="165"/>
-</p>
-
----
 
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/nusum-harika-0008b9339">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  <a href="www.linkedin.com/in/nusum-harika-0008b9339" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
 
